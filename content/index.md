@@ -4,7 +4,7 @@ aliases:
   - Home
 type: structure
 created: 2026-04-22
-updated: 2026-11-14T09:33
+updated: 2026-12-09T14:44
 id: 20260425-160839
 draft: false
 ---
@@ -68,6 +68,8 @@ draft: false
 
 ---
 - [2026年11月に視聴しておきたいリスト：Hulu](hulu-watchlist-november-2026.md)
+- [2026年11月に視聴しておきたいリスト：AppleTV](appletv-watchlist-november-2026.md)
+- [2026年11月に視聴しておきたいリスト：Disney-plus](disney-plus-watchlist-november-2026.md)
 
 ---
 

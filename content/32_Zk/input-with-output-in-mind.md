@@ -4,7 +4,7 @@ aliases:
   - アウトプットを前提としてインプットする
 type: fleeting
 created: 2026-10-11T22:02:16+09:00
-updated: 2026-10-21T07:16
+updated: 2026-11-28T09:44
 id: 20261011-220216
 permalink:
 draft: false
@@ -17,3 +17,8 @@ tags:
 そこで、「目的意識」を持って、自分にとって必要な情報が「何か」を考えて、必要な情報を読み取ることが大事になってくる。
 
 https://youtu.be/fBCEwR9rh5o?si=gTUR0YTakb-HPfwQ
+
+
+![[book1.png|25x25]]
+[投資としての読書](toushi-toshite-no-dokusho.md)
+[頭がいい人の読書術 : 1冊10分でインプットし、30分でアウトプットする技術](atama-ga-ii-hito-no-dokushojutsu.md)

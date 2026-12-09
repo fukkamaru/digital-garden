@@ -4,7 +4,7 @@ aliases:
   - 投資としての読書
 type: literature
 created: 2026-10-04T00:58:24+09:00
-updated: 2026-11-24T07:46
+updated: 2026-11-28T09:43
 id: 20261004-005824
 permalink:
 draft: false
@@ -18,9 +18,6 @@ draft: false
 
 
 > 読書の順番を考える：アウトプット → インプットの順を進める。
-
-→ [[input-with-output-in-mind|アウトプットを前提としてインプットする]]
-
 
 - 二刀流選書術：読む前に失敗を回避する
 - ペライチ読書法：大事な2割を1枚にまとめる
