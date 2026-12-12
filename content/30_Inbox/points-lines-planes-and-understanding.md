@@ -4,10 +4,10 @@ aliases:
   - 点・線・面・立体｜事例の追加によって理解はどう変化するか
 type: literature
 created: 2026-12-09T16:32:23+09:00
-updated: 2026-12-09T21:16
+updated: 2026-12-12T17:19
 id: 20261209-163223
 permalink:
-draft: false
+draft: true
 tags:
   - ai-generated
 ---

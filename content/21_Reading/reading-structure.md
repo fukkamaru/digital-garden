@@ -6,7 +6,7 @@ aliases:
   - わっちの本棚
 type: structure
 created: 2026-09-02T08:15:12+09:00
-updated: 2026-12-02T18:43
+updated: 2026-12-12T17:07
 id: 20260902-081512
 permalink:
 draft: false
@@ -35,6 +35,7 @@ draft: false
 	- 007：
 		- [メタバースとは何か～ネット上の「もう一つの世界」～](metabaasu-to-wa-nanika-nettojou-no-mou-hitotsu-no-sekai.md)
 		- [世界一流エンジニアの思考法](sekai-ichiryuu-enjinia-no-shikouhou.md)
+		- [数学者が検証！ アルゴリズムはどれほど人を支配しているのか？](algorithm-wa-dorehodo-hito-wo-shihai-shiteiru-noka.md)
 	- 019：図書館. 図書館学
 		- [正しい本の読み方](tadashii-hon-no-yomikata.md)
 		- [忘れる読書](wasureru-dokusho.md)
@@ -167,6 +168,7 @@ draft: false
 
 
 ---
+
 
 - [小相撲殺人事件](小相撲殺人事件)
 - [三行で撃つ](無題のファイル%203.md)

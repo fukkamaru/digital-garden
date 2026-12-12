@@ -4,13 +4,14 @@ aliases:
   - PSDファイルとは
 type: literature
 created: 2026-12-09T13:46:06+09:00
-updated: 2026-12-09T14:22
+updated: 2026-12-12T17:19
 id: 20261209-134606
 permalink:
 draft: false
 tags:
   - ai-generated
 ---
+![[chatgpt.png|25x25]]
 PSD（Photoshop Document）とは、Adobe Photoshopの標準的な画像編集用ファイル形式である。拡張子は `.psd`。
 
 JPEGやPNGが主に完成した画像を保存するのに対し、PSDはレイヤーや文字、マスク、色調補正などの編集情報も保持できる。そのため、保存後も各要素を個別に編集できる。

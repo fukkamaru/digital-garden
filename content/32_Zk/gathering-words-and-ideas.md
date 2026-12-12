@@ -4,7 +4,7 @@ aliases:
   - 言葉と発想の採集
 type: literature
 created: 2026-10-11T19:41:18+09:00
-updated: 2026-11-25T18:17
+updated: 2026-12-12T17:22
 id: 20261011-194118
 permalink:
 draft: false
@@ -16,7 +16,7 @@ tags:
 - 乾拭き、水拭き、うんち拭き
 - コンサル栄えて、国滅ぶ
 - ロバが旅に出たところで馬になって帰ってくるわけではない
-
+- [ハンドルを回せば答えが返ってくる装置](a-machine-that-returns-answers-by-turning-a-crank.md)
 
 
 - 1日1%の積み重ね
