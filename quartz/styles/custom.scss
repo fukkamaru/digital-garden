@@ -37,6 +37,22 @@ article #home-navigation + ul > li > ul {
 
 
 /* =========================================================
+   基本フォントの変更
+   ========================================================= */
+body {
+  --bodyFont: "UD デジタル 教科書体 NP",
+              "UD Digi Kyokasho NP",
+              "UD デジタル 教科書体 NP-R",
+              "UD Digi Kyokasho NP-R",
+              sans-serif;
+
+  --headerFont: var(--bodyFont);
+  --titleFont: var(--bodyFont);
+}
+
+
+
+/* =========================================================
    Reading Structure
    ========================================================= */
 
